@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro / Inicio de sesión</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="titulo-pagina">Musicaledaria</div>
+
+  <div class="form-container">
+    <div class="button-group">
+      <button id="btn-register" class="active">Registrarse</button>
+      <button id="btn-login">Inicio de sesión</button>
+    </div>
+
+    <!-- Formulario de REGISTRO -->
+    <form id="register-form">
+      <input type="text" id="name" placeholder="Nombre" required />
+      <input type="email" id="email" placeholder="Gmail" required />
+      <input type="password" id="password" placeholder="Contraseña" required />
+
+      <select id="role" required>
+        <option value="">Seleccionar tipo</option>
+        <option value="comun">Usuario Común</option>
+        <option value="artista">Artista</option>
+      </select>
+
+      <button type="submit">Registrarse</button>
+      <p id="register-message"></p>
+    </form>
+
+    <!-- FORMULARIO PARA VALIDAR TOKEN -->
+    <form id="token-form" style="display: none;">
+      <h3>Validar token para activar cuenta</h3>
+      <input type="email" id="token-email" readonly />
+      <input type="text" id="token-input" placeholder="Ingrese el token" required />
+      <button type="submit">Verificar Token</button>
+      <p id="token-message"></p>
+    </form>
+
+    <!-- Formulario de LOGIN (puede completarse después) -->
+    <form id="login-form" style="display: none;">
+      <input type="email" id="login-email" placeholder="Gmail" required />
+      <input type="password" id="login-password" placeholder="Contraseña" required />
+      <button type="submit">Iniciar sesión</button>
+      <p id="login-message"></p>
+    </form>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/register.js"></script>
+  <script src="js/login.js"></script>
+
+  <!-- Script para cambiar entre formularios -->
+  <script>
+    const btnRegister = document.getElementById('btn-register');
+    const btnLogin = document.getElementById('btn-login');
+    const formRegister = document.getElementById('register-form');
+    const formLogin = document.getElementById('login-form');
+
+    btnRegister.addEventListener('click', () => {
+      formRegister.style.display = 'block';
+      formLogin.style.display = 'none';
+      btnRegister.classList.add('active');
+      btnLogin.classList.remove('active');
+    });
+
+    btnLogin.addEventListener('click', () => {
+      formRegister.style.display = 'none';
+      formLogin.style.display = 'block';
+      btnRegister.classList.remove('active');
+      btnLogin.classList.add('active');
+    });
+  </script>
+</body>
+</html>
+
+
+

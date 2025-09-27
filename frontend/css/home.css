@@ -1,0 +1,191 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo pastel suave */
+body {
+  background: #f5f7f9; /* celeste muy suave */
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header fijo arriba */
+header {
+  background: #e1f0f7; /* azul pastel claro */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  gap: 20px;
+}
+
+/* Logo estilo */
+.logo {
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: #3478f6; /* azul medio */
+  letter-spacing: 3px;
+  margin-right: auto; /* para empujar todo a la derecha */
+}
+
+/* Icono perfil redondo */
+.profile-icon img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #3478f6;
+  transition: transform 0.3s ease;
+}
+.profile-icon img:hover {
+  transform: scale(1.1);
+}
+
+/* Botón logout */
+#logout-btn {
+  background-color: #ff6b6b;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+#logout-btn:hover {
+  background-color: #e04848;
+}
+
+/* Contenedor central de búsqueda */
+main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Barra de búsqueda grande y limpia */
+.search-container {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-container input[type="search"] {
+  flex-grow: 1;
+  padding: 15px 20px;
+  border-radius: 40px;
+  border: 1.5px solid #c2d1e8;
+  font-size: 1.2rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-container input[type="search"]:focus {
+  border-color: #3478f6;
+}
+
+/* Botón buscar redondeado */
+.search-container button {
+  background-color: #3478f6;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-container button:hover {
+  background-color: #245bb5;
+}
+
+.user-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background 0.2s;
+}
+.user-card:hover {
+  background: #f0f0f0;
+}
+
+.user-card img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.profile-modal {
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.profile-modal .modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.profile-modal .close-btn {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.profile-modal img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+/* Contenedor del calendario */
+#calendar-container {
+  margin: 20px auto;      /* separación con el buscador */
+  width: 75%;             /* ocupa 3/4 del ancho en desktop */
+  max-width: 1200px;      /* límite opcional */
+  background: #fff;       /* fondo blanco para destacar */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* El calendario se expande al ancho del contenedor */
+#calendar {
+  width: 100%;
+}
+
+/* 📱 Responsividad: en pantallas chicas ocupa todo */
+@media (max-width: 768px) {
+  #calendar-container {
+    width: 95%;   /* ocupa casi todo en móviles */
+    padding: 15px;
+  }
+}

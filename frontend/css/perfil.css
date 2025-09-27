@@ -1,0 +1,151 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f7;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 2px solid #ccc;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #5a2db9;
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 20px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(to right, #aef, #d6a6f5);
+  font-weight: bold;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #7ac, #a4a6f5);
+  transform: scale(1.05);
+}
+
+main {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #f7f8fc;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #444;
+}
+
+form label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+form input[type="text"],
+form input[type="tel"],
+form input[type="url"],
+form input[type="color"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  box-shadow: inset 3px 3px 8px #ccc, inset -3px -3px 8px #fff;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+form button[type="submit"] {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  background: linear-gradient(to right, #5a2db9, #a87cff);
+  color: #fff;
+  font-weight: bold;
+}
+
+#profile-message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: #d9534f;
+}
+
+/* Vista del perfil */
+.profile-view {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-view img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #5a2db9;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+
+.profile-links a {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 12px;
+  background: linear-gradient(to right, #aef, #d6a6f5);
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+.profile-links a:hover {
+  background: linear-gradient(to right, #7ac, #a4a6f5);
+  transform: scale(1.1);
+}
+
+#edit-btn {
+  margin-top: 15px;
+  background: linear-gradient(to right, #5a2db9, #a87cff);
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+#edit-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Formulario */
+.hidden {
+  display: none;
+}

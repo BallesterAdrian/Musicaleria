@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Perfil - MUSICALEDARIA</title>
+  <link rel="stylesheet" href="css/perfil.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo" onclick="window.location.href='home.html'">MUSICALEDARIA</div>
+    <button id="logout-btn" class="btn-logout">Salir</button>
+  </header>
+
+  <main class="main-content">
+    <!-- Vista de perfil -->
+    <section id="profile-view" class="profile-view card">
+      <div class="profile-header">
+        <img id="view-photo" alt="Foto de perfil" class="profile-photo">
+        <div class="profile-info">
+          <h2 id="view-name" class="profile-name">Nombre del usuario</h2>
+          <p id="view-phone" class="profile-phone">Teléfono: </p>
+        </div>
+      </div>
+      <div class="profile-links" id="view-links"></div>
+      <div class="profile-actions">
+        <button id="edit-btn" class="btn-edit">Editar perfil</button>
+      </div>
+    </section>
+
+   <!-- Formulario de edición -->
+<form id="profile-form" class="profile-form card hidden">
+  <h3>Editar Perfil</h3>
+  <div class="form-group">
+    <label>Teléfono:</label>
+    <input type="tel" id="phone" name="phone">
+  </div>
+  <div class="form-group">
+    <label>Foto de perfil (URL):</label>
+    <input type="url" id="photo" name="photo">
+  </div>
+  <div class="form-group">
+    <label>Link YouTube:</label>
+    <input type="url" id="youtube" name="youtube">
+  </div>
+  <div class="form-group">
+    <label>Link Google Drive:</label>
+    <input type="url" id="gdrive" name="gdrive">
+  </div>
+  <div class="form-group">
+    <label>Link Spotify:</label>
+    <input type="url" id="spotify" name="spotify">
+  </div>
+  <div class="form-group">
+    <label>Link Instagram:</label>
+    <input type="url" id="instagram" name="instagram">
+  </div>
+  <div class="form-group">
+    <label>Sitio web:</label>
+    <input type="url" id="website" name="website">
+  </div>
+  <div class="form-group">
+    <label>Color de fondo:</label>
+    <input type="color" id="bgcolor" name="bgcolor">
+  </div>
+  <button type="submit">Guardar cambios</button>
+  <button type="button" id="cancel-btn">Cancelar</button>
+  <p id="profile-message"></p>
+</form>
+
+  </main>
+
+  <script src="js/perfil.js"></script>
+</body>
+</html>
+
+

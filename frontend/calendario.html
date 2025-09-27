@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendario de Eventos</title>
+  <link rel="stylesheet" href="css/calendario.css">
+</head>
+<body>
+  <!-- Header / perfil -->
+  <header>
+    <h1>Calendario de Eventos</h1>
+    <div id="user-info">
+      <span id="userName">Hola, Usuario</span>
+      <button id="logout-btn">Cerrar sesión</button>
+    </div>
+    
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.min.css" rel="stylesheet">
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+  </header>
+
+  <!-- Contenedor del calendario -->
+  <main>
+    <div id="calendar-container">
+      <!-- Aquí se renderizará el calendario -->
+      <div id="calendar"></div>
+    </div>
+    
+    <!-- Modal de evento -->
+    <div id="eventModal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <h2>Crear / Editar Evento</h2>
+        <form id="eventForm">
+          <label for="eventTitle">Nombre del evento:</label>
+          <input type="text" id="eventTitle" name="title" required>
+
+          <label for="eventDate">Fecha y hora:</label>
+          <input type="datetime-local" id="eventDate" name="datetime" required>
+
+          <label for="eventPlace">Lugar de la presentación:</label>
+          <input type="text" id="eventPlace" name="place" required>
+
+          <label for="eventModality">Modalidad de entrada:</label>
+          <select id="eventModality" name="modality" required>
+            <option value="gorra">Gorra</option>
+            <option value="gratuito">Gratuito</option>
+            <option value="beneficio">Beneficio</option>
+            <option value="arancelado">Arancelado</option>
+          </select>
+
+          <label for="eventPrice">Precio (opcional):</label>
+          <input type="number" id="eventPrice" name="price">
+
+          <label for="ticketLink">Enlace a venta de entradas (opcional):</label>
+          <input type="url" id="ticketLink" name="ticketLink">
+
+          <label for="flyerLink">Enlace a flyer en Google Drive (opcional):</label>
+          <input type="url" id="flyerLink" name="flyerLink">
+
+          <button type="submit">Guardar Evento</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/calendario.js"></script>
+</body>
+</html>
+

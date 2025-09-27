@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home - MUSICALEDARIA</title>
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/calendario.css" />
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.min.css" rel="stylesheet">
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+  <script>
+  console.log("FullCalendar cargado?", typeof FullCalendar !== "undefined");
+</script>
+
+</head>
+<body>
+  <header>
+    <div class="logo">MUSICALEDARIA</div>
+    <div class="profile-icon" id="btn-profile" title="Perfil de usuario">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"  alt="Perfil" />
+    </div>
+    <button id="logout-btn" title="Cerrar sesión">Salir</button>
+  </header>
+
+  <main>
+    <div class="search-container">
+      <input id="search-input" type="search" placeholder="Buscar artistas..." />
+      <button id="search-btn">Buscar</button>
+    </div>
+
+    <!-- Contenedor para calendario -->
+    <div id="calendar-container">
+      <h2>Calendario de Eventos</h2>
+      <div id="calendar"></div>
+    </div>
+    
+<!-- Modal para creación/edición de eventos -->
+<div id="eventModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h3>Crear / Editar Evento</h3>
+    <form id="eventForm">
+      
+      <!-- Campo obligatorio: Título del evento -->
+      <label for="eventTitle">Título del evento:</label>
+      <input type="text" id="eventTitle" name="title" required />
+
+      <label for="eventDate">Fecha y hora:</label>
+      <input type="datetime-local" id="eventDate" name="datetime" required />
+
+      <label for="eventPlace">Lugar:</label>
+      <input type="text" id="eventPlace" name="place" required />
+
+      <label for="eventModality">Modalidad de entrada:</label>
+      <select id="eventModality" name="modality" required>
+        <option value="gorra">Gorra</option>
+        <option value="gratuito">Gratuito</option>
+        <option value="beneficio">Beneficio</option>
+        <option value="arancelado">Arancelado</option>
+      </select>
+
+      <label for="eventPrice">Precio (opcional):</label>
+      <input type="number" id="eventPrice" name="price" />
+
+      <label for="ticketLink">Enlace venta entradas (opcional):</label>
+      <input type="url" id="ticketLink" name="ticketLink" />
+
+      <label for="flyerLink">Enlace Google Drive del flyer:</label>
+      <input type="url" id="flyerLink" name="flyerLink" />
+
+      <button type="submit">Guardar Evento</button>
+    </form>
+  </div>
+</div>
+
+
+    <!-- Contenedor de resultados de búsqueda -->
+    <div id="results"></div>
+  </main>
+
+  <script src="js/home.js"></script>
+  <script src="js/calendario.js"></script>
+</body>
+</html>
+
+
